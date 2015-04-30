@@ -23,6 +23,8 @@
  * En tant qu'utilisateur, je peux cliquer sur un produit de la liste pour afficher ses détails.
 * Ajouter un produit à mon panier
  * En tant qu'utilisateur, je peux ajouter un produit à mon panier depuis la liste des produits ou de la page détails du produit.
+
+## 3. Gestion des achats
 * Modifier mon panier
  * En tant qu'utilisateur, je peux supprimer des produits de mon panier et modifier la quantité demandée.
 * Visualiser mon panier
