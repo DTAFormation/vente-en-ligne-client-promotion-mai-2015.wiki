@@ -1,4 +1,4 @@
-# Gestion de compte
+#1. Gestion de compte
 * Inscription
 * Connexion au compte
 * Déconnexion du compte
@@ -6,7 +6,7 @@
 * Suppression du compte
 * Réception de mail de confirmation d’inscription au compte
 
-# Navigation produits
+#2. Navigation produits
 * Visualisation de la liste des produits
 * Ajout de produit(s) au panier
 * Visualisation des détails d’un produit
@@ -16,7 +16,7 @@
 * Partage d’une fiche produit sur les réseaux sociaux
 
 
-# Gestion des achats
+#3. Gestion des achats
 * Visualisation du panier
 * Modification du panier
 * Validation de la commande
