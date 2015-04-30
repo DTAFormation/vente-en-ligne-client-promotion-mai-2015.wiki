@@ -17,3 +17,18 @@
  * Les données de sessions sont supprimées
 
 ## 2. Navigation produits
+* Visualisation de la liste
+ * En tant qu'utilisateur, je visualise la liste des produits.
+* Visualisation des détails d'un produit
+ * En tant qu'utilisateur, je peux cliquer sur un produit de la liste pour afficher ses détails.
+* Ajouter un produit à mon panier
+ * En tant qu'utilisateur, je peux ajouter un produit à mon panier depuis la liste des produits ou de la page détails du produit.
+* Modifier mon panier
+ * En tant qu'utilisateur, je peux supprimer des produits de mon panier et modifier la quantité demandée.
+* Visualiser mon panier
+ * En tant qu'utilisateur, je peux visualiser les produits présents dans mon panier ainsi que leur prix et la quantité demandée.
+* Validation de ma commande
+ * En tant qu'utilisateur, je peux valider ma commande. 
+ * En tant qu'utilisateur non connecté, je suis redirigé vers le formulaire de connexion puis vers la page de paiement.
+ * En tant qu'utilisateur connecté, je suis dirigé vers la page de paiement.
+ * En tant qu'utilisateur connecté, lors de la validation de mon paiement, mon panier courant est supprimé.
