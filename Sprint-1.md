@@ -4,7 +4,7 @@
 * Inscription
  * En tant qu'utilisateur non connecté, j'ai accès à un bouton d'inscription
  * Le bouton d'inscription me redirige vers un formulaire d'inscription
- * La validation du formulaire enregistre l'utilisateur en base
+ * La validation du formulaire enregistre l'utilisateur en base et notifie à l'utilisateur qu'il a bien été enregistré
 * Connexion au compte
  * En tant qu'utilisateur non connecté, j'ai accès à un bouton de connexion
  * Le bouton de connexion me redirige vers un formulaire de connexion
